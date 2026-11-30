@@ -152,16 +152,16 @@
       "totalGainSinceTracked": 1934
     },
     "simplexai-labs/linger": {
-      "lastSentTimestamp": 1795504213033,
-      "lastSentStars": 4248,
+      "lastSentTimestamp": 1796013366100,
+      "lastSentStars": 5453,
       "initialRecordedStars": 4248,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 1205
     },
     "R0Y00/Xbox2Windows": {
-      "lastSentTimestamp": 1795504213033,
-      "lastSentStars": 1675,
+      "lastSentTimestamp": 1796013366100,
+      "lastSentStars": 2076,
       "initialRecordedStars": 1675,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 401
     },
     "XinaTian/MROffice": {
       "lastSentTimestamp": 1795585490944,
@@ -239,6 +239,12 @@
       "lastSentTimestamp": 1795924922456,
       "lastSentStars": 3033,
       "initialRecordedStars": 3033,
+      "totalGainSinceTracked": 0
+    },
+    "setyamickala/airdrop-agent": {
+      "lastSentTimestamp": 1796013366100,
+      "lastSentStars": 109,
+      "initialRecordedStars": 109,
       "totalGainSinceTracked": 0
     }
   }
