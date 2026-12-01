@@ -164,16 +164,16 @@
       "totalGainSinceTracked": 401
     },
     "XinaTian/MROffice": {
-      "lastSentTimestamp": 1795585490944,
-      "lastSentStars": 4113,
+      "lastSentTimestamp": 1796127927743,
+      "lastSentStars": 5457,
       "initialRecordedStars": 4113,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 1344
     },
     "FrigadeHQ/yogurt": {
-      "lastSentTimestamp": 1795671254339,
-      "lastSentStars": 3570,
+      "lastSentTimestamp": 1796127927743,
+      "lastSentStars": 3981,
       "initialRecordedStars": 3570,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 411
     },
     "wquguru/cicada": {
       "lastSentTimestamp": 1795671254339,
@@ -245,6 +245,30 @@
       "lastSentTimestamp": 1796013366100,
       "lastSentStars": 109,
       "initialRecordedStars": 109,
+      "totalGainSinceTracked": 0
+    },
+    "opensetlabs/openset-llm": {
+      "lastSentTimestamp": 1796127927743,
+      "lastSentStars": 3005,
+      "initialRecordedStars": 3005,
+      "totalGainSinceTracked": 0
+    },
+    "Slow-best-3/jetbrains-aqua": {
+      "lastSentTimestamp": 1796127927743,
+      "lastSentStars": 213,
+      "initialRecordedStars": 213,
+      "totalGainSinceTracked": 0
+    },
+    "zhu-ellis/loupedeck-ct-software": {
+      "lastSentTimestamp": 1796127927743,
+      "lastSentStars": 212,
+      "initialRecordedStars": 212,
+      "totalGainSinceTracked": 0
+    },
+    "kadirortiz23/virtualbox-7-pro": {
+      "lastSentTimestamp": 1796127927743,
+      "lastSentStars": 209,
+      "initialRecordedStars": 209,
       "totalGainSinceTracked": 0
     }
   }
