@@ -194,10 +194,10 @@
       "totalGainSinceTracked": 0
     },
     "ombralabs/ombra": {
-      "lastSentTimestamp": 1795757323016,
-      "lastSentStars": 155,
+      "lastSentTimestamp": 1796236749044,
+      "lastSentStars": 277,
       "initialRecordedStars": 155,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 122
     },
     "sarpstar/cinecode": {
       "lastSentTimestamp": 1795842229677,
@@ -269,6 +269,12 @@
       "lastSentTimestamp": 1796127927743,
       "lastSentStars": 209,
       "initialRecordedStars": 209,
+      "totalGainSinceTracked": 0
+    },
+    "nhrbuilds/flashbrowse": {
+      "lastSentTimestamp": 1796236749044,
+      "lastSentStars": 118,
+      "initialRecordedStars": 118,
       "totalGainSinceTracked": 0
     }
   }
