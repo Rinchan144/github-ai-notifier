@@ -140,16 +140,16 @@
       "totalGainSinceTracked": 0
     },
     "ersinkoc/phonebox": {
-      "lastSentTimestamp": 1795842229677,
-      "lastSentStars": 7779,
+      "lastSentTimestamp": 1796336589058,
+      "lastSentStars": 11373,
       "initialRecordedStars": 5119,
-      "totalGainSinceTracked": 2660
+      "totalGainSinceTracked": 6254
     },
     "pierridotite/mobile-agent-testers": {
-      "lastSentTimestamp": 1795842229677,
-      "lastSentStars": 2637,
+      "lastSentTimestamp": 1796336589058,
+      "lastSentStars": 3421,
       "initialRecordedStars": 703,
-      "totalGainSinceTracked": 1934
+      "totalGainSinceTracked": 2718
     },
     "simplexai-labs/linger": {
       "lastSentTimestamp": 1796013366100,
@@ -188,10 +188,10 @@
       "totalGainSinceTracked": 0
     },
     "Immortal-Protocols/lastbook": {
-      "lastSentTimestamp": 1795757323016,
-      "lastSentStars": 3094,
+      "lastSentTimestamp": 1796336589058,
+      "lastSentStars": 3204,
       "initialRecordedStars": 3094,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 110
     },
     "ombralabs/ombra": {
       "lastSentTimestamp": 1796236749044,
@@ -206,10 +206,10 @@
       "totalGainSinceTracked": 0
     },
     "ZiChuanLan/freebie-radar": {
-      "lastSentTimestamp": 1795842229677,
-      "lastSentStars": 3063,
+      "lastSentTimestamp": 1796336589058,
+      "lastSentStars": 3520,
       "initialRecordedStars": 3063,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 457
     },
     "DIYgod/pinky": {
       "lastSentTimestamp": 1795842229677,
@@ -275,6 +275,18 @@
       "lastSentTimestamp": 1796236749044,
       "lastSentStars": 118,
       "initialRecordedStars": 118,
+      "totalGainSinceTracked": 0
+    },
+    "wrong-nebula/forma": {
+      "lastSentTimestamp": 1796336589058,
+      "lastSentStars": 4783,
+      "initialRecordedStars": 4783,
+      "totalGainSinceTracked": 0
+    },
+    "gee-fox/geefox": {
+      "lastSentTimestamp": 1796336589058,
+      "lastSentStars": 120,
+      "initialRecordedStars": 120,
       "totalGainSinceTracked": 0
     }
   }
