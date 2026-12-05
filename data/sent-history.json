@@ -152,10 +152,10 @@
       "totalGainSinceTracked": 2718
     },
     "simplexai-labs/linger": {
-      "lastSentTimestamp": 1796013366100,
-      "lastSentStars": 5453,
+      "lastSentTimestamp": 1796446104225,
+      "lastSentStars": 6117,
       "initialRecordedStars": 4248,
-      "totalGainSinceTracked": 1205
+      "totalGainSinceTracked": 1869
     },
     "R0Y00/Xbox2Windows": {
       "lastSentTimestamp": 1796013366100,
@@ -287,6 +287,12 @@
       "lastSentTimestamp": 1796336589058,
       "lastSentStars": 120,
       "initialRecordedStars": 120,
+      "totalGainSinceTracked": 0
+    },
+    "alesha-pro/llm.asm": {
+      "lastSentTimestamp": 1796446104225,
+      "lastSentStars": 5872,
+      "initialRecordedStars": 5872,
       "totalGainSinceTracked": 0
     }
   }
