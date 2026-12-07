@@ -170,10 +170,10 @@
       "totalGainSinceTracked": 1344
     },
     "FrigadeHQ/yogurt": {
-      "lastSentTimestamp": 1796127927743,
-      "lastSentStars": 3981,
+      "lastSentTimestamp": 1796618694809,
+      "lastSentStars": 4290,
       "initialRecordedStars": 3570,
-      "totalGainSinceTracked": 411
+      "totalGainSinceTracked": 720
     },
     "wquguru/cicada": {
       "lastSentTimestamp": 1795671254339,
@@ -248,28 +248,28 @@
       "totalGainSinceTracked": 0
     },
     "opensetlabs/openset-llm": {
-      "lastSentTimestamp": 1796127927743,
-      "lastSentStars": 3005,
+      "lastSentTimestamp": 1796618694809,
+      "lastSentStars": 3546,
       "initialRecordedStars": 3005,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 541
     },
     "Slow-best-3/jetbrains-aqua": {
-      "lastSentTimestamp": 1796127927743,
-      "lastSentStars": 213,
+      "lastSentTimestamp": 1796618694809,
+      "lastSentStars": 324,
       "initialRecordedStars": 213,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 111
     },
     "zhu-ellis/loupedeck-ct-software": {
-      "lastSentTimestamp": 1796127927743,
-      "lastSentStars": 212,
+      "lastSentTimestamp": 1796618694809,
+      "lastSentStars": 330,
       "initialRecordedStars": 212,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 118
     },
     "kadirortiz23/virtualbox-7-pro": {
-      "lastSentTimestamp": 1796127927743,
-      "lastSentStars": 209,
+      "lastSentTimestamp": 1796618694809,
+      "lastSentStars": 328,
       "initialRecordedStars": 209,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 119
     },
     "nhrbuilds/flashbrowse": {
       "lastSentTimestamp": 1796236749044,
@@ -299,6 +299,24 @@
       "lastSentTimestamp": 1796530970241,
       "lastSentStars": 121,
       "initialRecordedStars": 121,
+      "totalGainSinceTracked": 0
+    },
+    "PattersonDavid1989/jetbrains-teamcity-2026": {
+      "lastSentTimestamp": 1796618694809,
+      "lastSentStars": 167,
+      "initialRecordedStars": 167,
+      "totalGainSinceTracked": 0
+    },
+    "martinez-yan/redgate-sql-toolbelt-2026": {
+      "lastSentTimestamp": 1796618694809,
+      "lastSentStars": 166,
+      "initialRecordedStars": 166,
+      "totalGainSinceTracked": 0
+    },
+    "Zhengbulent7442/ansys-sherlock": {
+      "lastSentTimestamp": 1796618694809,
+      "lastSentStars": 163,
+      "initialRecordedStars": 163,
       "totalGainSinceTracked": 0
     }
   }
