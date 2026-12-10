@@ -236,10 +236,10 @@
       "totalGainSinceTracked": 0
     },
     "nexu-io/opengame": {
-      "lastSentTimestamp": 1796384583068,
-      "lastSentStars": 5373,
+      "lastSentTimestamp": 1796902754191,
+      "lastSentStars": 6556,
       "initialRecordedStars": 3033,
-      "totalGainSinceTracked": 2340
+      "totalGainSinceTracked": 3523
     },
     "setyamickala/airdrop-agent": {
       "lastSentTimestamp": 1796013366100,
@@ -290,10 +290,10 @@
       "totalGainSinceTracked": 118
     },
     "alesha-pro/llm.asm": {
-      "lastSentTimestamp": 1796446104225,
-      "lastSentStars": 5872,
+      "lastSentTimestamp": 1796902754191,
+      "lastSentStars": 6939,
       "initialRecordedStars": 5872,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 1067
     },
     "ammarkassabli/ai-site-cloner": {
       "lastSentTimestamp": 1796530970241,
@@ -335,6 +335,42 @@
       "lastSentTimestamp": 1796719404109,
       "lastSentStars": 120,
       "initialRecordedStars": 120,
+      "totalGainSinceTracked": 0
+    },
+    "qianyiai/KuroCat": {
+      "lastSentTimestamp": 1796902754191,
+      "lastSentStars": 3234,
+      "initialRecordedStars": 3234,
+      "totalGainSinceTracked": 0
+    },
+    "sol1560/Captae": {
+      "lastSentTimestamp": 1796902754191,
+      "lastSentStars": 2339,
+      "initialRecordedStars": 2339,
+      "totalGainSinceTracked": 0
+    },
+    "haziqahmedqasmi/PeakCut": {
+      "lastSentTimestamp": 1796902754191,
+      "lastSentStars": 2294,
+      "initialRecordedStars": 2294,
+      "totalGainSinceTracked": 0
+    },
+    "veristack-ai/synthetic-test-documents-api-javascript": {
+      "lastSentTimestamp": 1796902754191,
+      "lastSentStars": 219,
+      "initialRecordedStars": 219,
+      "totalGainSinceTracked": 0
+    },
+    "veristack-ai/synthetic-test-documents-api-python": {
+      "lastSentTimestamp": 1796902754191,
+      "lastSentStars": 219,
+      "initialRecordedStars": 219,
+      "totalGainSinceTracked": 0
+    },
+    "shamsbd71/bd-etax-assistant": {
+      "lastSentTimestamp": 1796902754191,
+      "lastSentStars": 123,
+      "initialRecordedStars": 123,
       "totalGainSinceTracked": 0
     }
   }
