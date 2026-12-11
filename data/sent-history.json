@@ -372,6 +372,24 @@
       "lastSentStars": 123,
       "initialRecordedStars": 123,
       "totalGainSinceTracked": 0
+    },
+    "51bodila/all-uncensored-ai": {
+      "lastSentTimestamp": 1796991828455,
+      "lastSentStars": 3246,
+      "initialRecordedStars": 3246,
+      "totalGainSinceTracked": 0
+    },
+    "clipy-recorder/clipy": {
+      "lastSentTimestamp": 1796991828455,
+      "lastSentStars": 2481,
+      "initialRecordedStars": 2481,
+      "totalGainSinceTracked": 0
+    },
+    "Dylan-Nihilo/iris": {
+      "lastSentTimestamp": 1796991828455,
+      "lastSentStars": 104,
+      "initialRecordedStars": 104,
+      "totalGainSinceTracked": 0
     }
   }
 }
