@@ -320,10 +320,10 @@
       "totalGainSinceTracked": 0
     },
     "wrong-nebula/sculta": {
-      "lastSentTimestamp": 1796719404109,
-      "lastSentStars": 13244,
+      "lastSentTimestamp": 1797157354006,
+      "lastSentStars": 21573,
       "initialRecordedStars": 13244,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 8329
     },
     "erkamyaman/unslop-anything": {
       "lastSentTimestamp": 1796719404109,
@@ -332,10 +332,10 @@
       "totalGainSinceTracked": 0
     },
     "Echoxiawan/Astra": {
-      "lastSentTimestamp": 1796719404109,
-      "lastSentStars": 120,
+      "lastSentTimestamp": 1797157354006,
+      "lastSentStars": 237,
       "initialRecordedStars": 120,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 117
     },
     "qianyiai/KuroCat": {
       "lastSentTimestamp": 1796902754191,
@@ -395,6 +395,18 @@
       "lastSentTimestamp": 1797078776044,
       "lastSentStars": 2599,
       "initialRecordedStars": 2599,
+      "totalGainSinceTracked": 0
+    },
+    "RitOnchain/awesome-free-ai-apis": {
+      "lastSentTimestamp": 1797157354006,
+      "lastSentStars": 2640,
+      "initialRecordedStars": 2640,
+      "totalGainSinceTracked": 0
+    },
+    "mrnote-ai/MRNote": {
+      "lastSentTimestamp": 1797157354006,
+      "lastSentStars": 2607,
+      "initialRecordedStars": 2607,
       "totalGainSinceTracked": 0
     }
   }
