@@ -86,10 +86,10 @@
       "totalGainSinceTracked": 0
     },
     "waw666waw666/RegisterHub": {
-      "lastSentTimestamp": 1795757323016,
-      "lastSentStars": 403,
+      "lastSentTimestamp": 1797246411096,
+      "lastSentStars": 504,
       "initialRecordedStars": 299,
-      "totalGainSinceTracked": 104
+      "totalGainSinceTracked": 205
     },
     "BorisSun0424-boop/zaoba": {
       "lastSentTimestamp": 1795019215467,
@@ -146,10 +146,10 @@
       "totalGainSinceTracked": 6254
     },
     "pierridotite/mobile-agent-testers": {
-      "lastSentTimestamp": 1796803384351,
-      "lastSentStars": 4124,
+      "lastSentTimestamp": 1797246411096,
+      "lastSentStars": 4477,
       "initialRecordedStars": 703,
-      "totalGainSinceTracked": 3421
+      "totalGainSinceTracked": 3774
     },
     "simplexai-labs/linger": {
       "lastSentTimestamp": 1796446104225,
@@ -407,6 +407,12 @@
       "lastSentTimestamp": 1797157354006,
       "lastSentStars": 2607,
       "initialRecordedStars": 2607,
+      "totalGainSinceTracked": 0
+    },
+    "bts-io/codehawk": {
+      "lastSentTimestamp": 1797246411096,
+      "lastSentStars": 101,
+      "initialRecordedStars": 101,
       "totalGainSinceTracked": 0
     }
   }
