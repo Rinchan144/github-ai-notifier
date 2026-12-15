@@ -236,10 +236,10 @@
       "totalGainSinceTracked": 0
     },
     "nexu-io/opengame": {
-      "lastSentTimestamp": 1796902754191,
-      "lastSentStars": 6556,
+      "lastSentTimestamp": 1797354462095,
+      "lastSentStars": 6975,
       "initialRecordedStars": 3033,
-      "totalGainSinceTracked": 3523
+      "totalGainSinceTracked": 3942
     },
     "setyamickala/airdrop-agent": {
       "lastSentTimestamp": 1796013366100,
@@ -290,10 +290,10 @@
       "totalGainSinceTracked": 118
     },
     "alesha-pro/llm.asm": {
-      "lastSentTimestamp": 1796902754191,
-      "lastSentStars": 6939,
+      "lastSentTimestamp": 1797354462095,
+      "lastSentStars": 8480,
       "initialRecordedStars": 5872,
-      "totalGainSinceTracked": 1067
+      "totalGainSinceTracked": 2608
     },
     "ammarkassabli/ai-site-cloner": {
       "lastSentTimestamp": 1796530970241,
@@ -338,10 +338,10 @@
       "totalGainSinceTracked": 117
     },
     "qianyiai/KuroCat": {
-      "lastSentTimestamp": 1796902754191,
-      "lastSentStars": 3234,
+      "lastSentTimestamp": 1797354462095,
+      "lastSentStars": 3412,
       "initialRecordedStars": 3234,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 178
     },
     "sol1560/Captae": {
       "lastSentTimestamp": 1796902754191,
@@ -413,6 +413,12 @@
       "lastSentTimestamp": 1797246411096,
       "lastSentStars": 101,
       "initialRecordedStars": 101,
+      "totalGainSinceTracked": 0
+    },
+    "Laz1do/steam-showcase-studio": {
+      "lastSentTimestamp": 1797354462095,
+      "lastSentStars": 96,
+      "initialRecordedStars": 96,
       "totalGainSinceTracked": 0
     }
   }
