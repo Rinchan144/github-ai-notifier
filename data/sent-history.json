@@ -344,10 +344,10 @@
       "totalGainSinceTracked": 178
     },
     "sol1560/Captae": {
-      "lastSentTimestamp": 1796902754191,
-      "lastSentStars": 2339,
+      "lastSentTimestamp": 1797416499535,
+      "lastSentStars": 2479,
       "initialRecordedStars": 2339,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 140
     },
     "haziqahmedqasmi/PeakCut": {
       "lastSentTimestamp": 1796902754191,
@@ -419,6 +419,48 @@
       "lastSentTimestamp": 1797354462095,
       "lastSentStars": 96,
       "initialRecordedStars": 96,
+      "totalGainSinceTracked": 0
+    },
+    "Prakash-aguilar/dassault-tosca-2024": {
+      "lastSentTimestamp": 1797416499535,
+      "lastSentStars": 133,
+      "initialRecordedStars": 133,
+      "totalGainSinceTracked": 0
+    },
+    "sandlake30/jetbrains-aqua-2024-3": {
+      "lastSentTimestamp": 1797416499535,
+      "lastSentStars": 130,
+      "initialRecordedStars": 130,
+      "totalGainSinceTracked": 0
+    },
+    "highwolf193/gams": {
+      "lastSentTimestamp": 1797416499535,
+      "lastSentStars": 129,
+      "initialRecordedStars": 129,
+      "totalGainSinceTracked": 0
+    },
+    "rkomarov407/minitab-22": {
+      "lastSentTimestamp": 1797416499535,
+      "lastSentStars": 128,
+      "initialRecordedStars": 128,
+      "totalGainSinceTracked": 0
+    },
+    "Nelsonemeka1985/altair-embed-2024": {
+      "lastSentTimestamp": 1797416499535,
+      "lastSentStars": 127,
+      "initialRecordedStars": 127,
+      "totalGainSinceTracked": 0
+    },
+    "matthewnet4/rigol-ultra-sigma": {
+      "lastSentTimestamp": 1797416499535,
+      "lastSentStars": 126,
+      "initialRecordedStars": 126,
+      "totalGainSinceTracked": 0
+    },
+    "jagdishp141/intrepid-vehicle-spy": {
+      "lastSentTimestamp": 1797416499535,
+      "lastSentStars": 124,
+      "initialRecordedStars": 124,
       "totalGainSinceTracked": 0
     }
   }
