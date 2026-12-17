@@ -374,16 +374,16 @@
       "totalGainSinceTracked": 0
     },
     "51bodila/all-uncensored-ai": {
-      "lastSentTimestamp": 1796991828455,
-      "lastSentStars": 3246,
+      "lastSentTimestamp": 1797478539958,
+      "lastSentStars": 7174,
       "initialRecordedStars": 3246,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 3928
     },
     "clipy-recorder/clipy": {
-      "lastSentTimestamp": 1796991828455,
-      "lastSentStars": 2481,
+      "lastSentTimestamp": 1797478539958,
+      "lastSentStars": 3996,
       "initialRecordedStars": 2481,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 1515
     },
     "Dylan-Nihilo/iris": {
       "lastSentTimestamp": 1796991828455,
@@ -461,6 +461,18 @@
       "lastSentTimestamp": 1797416499535,
       "lastSentStars": 124,
       "initialRecordedStars": 124,
+      "totalGainSinceTracked": 0
+    },
+    "PopostAI/popost": {
+      "lastSentTimestamp": 1797478539958,
+      "lastSentStars": 2891,
+      "initialRecordedStars": 2891,
+      "totalGainSinceTracked": 0
+    },
+    "johnonline1996/flexsim": {
+      "lastSentTimestamp": 1797478539958,
+      "lastSentStars": 170,
+      "initialRecordedStars": 170,
       "totalGainSinceTracked": 0
     }
   }
