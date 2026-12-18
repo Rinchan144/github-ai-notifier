@@ -284,10 +284,10 @@
       "totalGainSinceTracked": 0
     },
     "gee-fox/geefox": {
-      "lastSentTimestamp": 1796803384351,
-      "lastSentStars": 238,
+      "lastSentTimestamp": 1797562180601,
+      "lastSentStars": 345,
       "initialRecordedStars": 120,
-      "totalGainSinceTracked": 118
+      "totalGainSinceTracked": 225
     },
     "alesha-pro/llm.asm": {
       "lastSentTimestamp": 1797354462095,
@@ -392,10 +392,10 @@
       "totalGainSinceTracked": 0
     },
     "sai2fast/zword": {
-      "lastSentTimestamp": 1797078776044,
-      "lastSentStars": 2599,
+      "lastSentTimestamp": 1797562180601,
+      "lastSentStars": 3241,
       "initialRecordedStars": 2599,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 642
     },
     "RitOnchain/awesome-free-ai-apis": {
       "lastSentTimestamp": 1797157354006,
@@ -473,6 +473,18 @@
       "lastSentTimestamp": 1797478539958,
       "lastSentStars": 170,
       "initialRecordedStars": 170,
+      "totalGainSinceTracked": 0
+    },
+    "doorlessai/explainer-video": {
+      "lastSentTimestamp": 1797562180601,
+      "lastSentStars": 3240,
+      "initialRecordedStars": 3240,
+      "totalGainSinceTracked": 0
+    },
+    "jessmec53535/Flash-btc-usdt-sender-software-and-free-demo-guide": {
+      "lastSentTimestamp": 1797562180601,
+      "lastSentStars": 172,
+      "initialRecordedStars": 172,
       "totalGainSinceTracked": 0
     }
   }
