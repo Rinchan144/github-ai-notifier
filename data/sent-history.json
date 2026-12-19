@@ -19,23 +19,11 @@
       "initialRecordedStars": 9064,
       "totalGainSinceTracked": 742
     },
-    "rddmwmddr/android-ad-cleaner": {
-      "lastSentTimestamp": 1795019215467,
-      "lastSentStars": 8337,
-      "initialRecordedStars": 8337,
-      "totalGainSinceTracked": 0
-    },
     "anhao/ai-pose-gallery-zh": {
       "lastSentTimestamp": 1795504213033,
       "lastSentStars": 7967,
       "initialRecordedStars": 7244,
       "totalGainSinceTracked": 723
-    },
-    "qybaihe/bla": {
-      "lastSentTimestamp": 1795019215467,
-      "lastSentStars": 6120,
-      "initialRecordedStars": 6120,
-      "totalGainSinceTracked": 0
     },
     "vercel-labs/ui": {
       "lastSentTimestamp": 1795504213033,
@@ -55,71 +43,17 @@
       "initialRecordedStars": 4586,
       "totalGainSinceTracked": 410
     },
-    "benjitaylor/skills": {
-      "lastSentTimestamp": 1795019215467,
-      "lastSentStars": 3740,
-      "initialRecordedStars": 3740,
-      "totalGainSinceTracked": 0
-    },
     "NiazMorshed2007/reanimate": {
       "lastSentTimestamp": 1795504213033,
       "lastSentStars": 2421,
       "initialRecordedStars": 1774,
       "totalGainSinceTracked": 647
     },
-    "WANGXIN-567/weread-book-exporter": {
-      "lastSentTimestamp": 1795019215467,
-      "lastSentStars": 878,
-      "initialRecordedStars": 878,
-      "totalGainSinceTracked": 0
-    },
-    "ngocanhnckh/renderlint": {
-      "lastSentTimestamp": 1795019215467,
-      "lastSentStars": 666,
-      "initialRecordedStars": 666,
-      "totalGainSinceTracked": 0
-    },
-    "lemonadesaltbagel/crab": {
-      "lastSentTimestamp": 1795019215467,
-      "lastSentStars": 392,
-      "initialRecordedStars": 392,
-      "totalGainSinceTracked": 0
-    },
     "waw666waw666/RegisterHub": {
       "lastSentTimestamp": 1797246411096,
       "lastSentStars": 504,
       "initialRecordedStars": 299,
       "totalGainSinceTracked": 205
-    },
-    "BorisSun0424-boop/zaoba": {
-      "lastSentTimestamp": 1795019215467,
-      "lastSentStars": 200,
-      "initialRecordedStars": 200,
-      "totalGainSinceTracked": 0
-    },
-    "ryukphp06/message-receiver-sample": {
-      "lastSentTimestamp": 1795019215467,
-      "lastSentStars": 153,
-      "initialRecordedStars": 153,
-      "totalGainSinceTracked": 0
-    },
-    "haiderfarooq3/paper-reel": {
-      "lastSentTimestamp": 1795019215467,
-      "lastSentStars": 145,
-      "initialRecordedStars": 145,
-      "totalGainSinceTracked": 0
-    },
-    "Bil0000/Hill-Climb": {
-      "lastSentTimestamp": 1795019215467,
-      "lastSentStars": 142,
-      "initialRecordedStars": 142,
-      "totalGainSinceTracked": 0
-    },
-    "ethanplusai/astro-conversion-kit": {
-      "lastSentTimestamp": 1795019215467,
-      "lastSentStars": 135,
-      "initialRecordedStars": 135,
-      "totalGainSinceTracked": 0
     },
     "mdiri-ai/SoduWork": {
       "lastSentTimestamp": 1795585490944,
@@ -320,10 +254,10 @@
       "totalGainSinceTracked": 0
     },
     "wrong-nebula/sculta": {
-      "lastSentTimestamp": 1797157354006,
-      "lastSentStars": 21573,
+      "lastSentTimestamp": 1797648406456,
+      "lastSentStars": 32373,
       "initialRecordedStars": 13244,
-      "totalGainSinceTracked": 8329
+      "totalGainSinceTracked": 19129
     },
     "erkamyaman/unslop-anything": {
       "lastSentTimestamp": 1796719404109,
@@ -398,16 +332,16 @@
       "totalGainSinceTracked": 642
     },
     "RitOnchain/awesome-free-ai-apis": {
-      "lastSentTimestamp": 1797157354006,
-      "lastSentStars": 2640,
+      "lastSentTimestamp": 1797648406456,
+      "lastSentStars": 3198,
       "initialRecordedStars": 2640,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 558
     },
     "mrnote-ai/MRNote": {
-      "lastSentTimestamp": 1797157354006,
-      "lastSentStars": 2607,
+      "lastSentTimestamp": 1797648406456,
+      "lastSentStars": 3555,
       "initialRecordedStars": 2607,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 948
     },
     "bts-io/codehawk": {
       "lastSentTimestamp": 1797246411096,
@@ -485,6 +419,12 @@
       "lastSentTimestamp": 1797562180601,
       "lastSentStars": 172,
       "initialRecordedStars": 172,
+      "totalGainSinceTracked": 0
+    },
+    "facebookincubator/origami-oss": {
+      "lastSentTimestamp": 1797648406456,
+      "lastSentStars": 536,
+      "initialRecordedStars": 536,
       "totalGainSinceTracked": 0
     }
   }
