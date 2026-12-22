@@ -61,18 +61,6 @@
       "initialRecordedStars": 3926,
       "totalGainSinceTracked": 3800
     },
-    "Tthanh2k6/turbo-browser-mcp": {
-      "lastSentTimestamp": 1795229779287,
-      "lastSentStars": 133,
-      "initialRecordedStars": 133,
-      "totalGainSinceTracked": 0
-    },
-    "gmpetrov/agent-screenplay": {
-      "lastSentTimestamp": 1795229779287,
-      "lastSentStars": 132,
-      "initialRecordedStars": 132,
-      "totalGainSinceTracked": 0
-    },
     "ersinkoc/phonebox": {
       "lastSentTimestamp": 1796336589058,
       "lastSentStars": 11373,
@@ -308,10 +296,10 @@
       "totalGainSinceTracked": 0
     },
     "51bodila/all-uncensored-ai": {
-      "lastSentTimestamp": 1797478539958,
-      "lastSentStars": 7174,
+      "lastSentTimestamp": 1797913655395,
+      "lastSentStars": 8359,
       "initialRecordedStars": 3246,
-      "totalGainSinceTracked": 3928
+      "totalGainSinceTracked": 5113
     },
     "clipy-recorder/clipy": {
       "lastSentTimestamp": 1797478539958,
@@ -431,6 +419,18 @@
       "lastSentTimestamp": 1797733753295,
       "lastSentStars": 186,
       "initialRecordedStars": 186,
+      "totalGainSinceTracked": 0
+    },
+    "Bndrwe/bob": {
+      "lastSentTimestamp": 1797913655395,
+      "lastSentStars": 2865,
+      "initialRecordedStars": 2865,
+      "totalGainSinceTracked": 0
+    },
+    "codeWithNitish01/OpenUltron": {
+      "lastSentTimestamp": 1797913655395,
+      "lastSentStars": 2749,
+      "initialRecordedStars": 2749,
       "totalGainSinceTracked": 0
     }
   }
