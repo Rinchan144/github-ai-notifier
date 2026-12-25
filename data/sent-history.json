@@ -1,54 +1,6 @@
 {
   "$schema": "Version 2.0 State Tracking",
   "repos": {
-    "heydamir/unslop": {
-      "lastSentTimestamp": 1795504213033,
-      "lastSentStars": 20960,
-      "initialRecordedStars": 18156,
-      "totalGainSinceTracked": 2804
-    },
-    "JuneYaooo/rea-video": {
-      "lastSentTimestamp": 1795504213033,
-      "lastSentStars": 12782,
-      "initialRecordedStars": 10607,
-      "totalGainSinceTracked": 2175
-    },
-    "wangzan101/Mika": {
-      "lastSentTimestamp": 1795504213033,
-      "lastSentStars": 9806,
-      "initialRecordedStars": 9064,
-      "totalGainSinceTracked": 742
-    },
-    "anhao/ai-pose-gallery-zh": {
-      "lastSentTimestamp": 1795504213033,
-      "lastSentStars": 7967,
-      "initialRecordedStars": 7244,
-      "totalGainSinceTracked": 723
-    },
-    "vercel-labs/ui": {
-      "lastSentTimestamp": 1795504213033,
-      "lastSentStars": 6939,
-      "initialRecordedStars": 5763,
-      "totalGainSinceTracked": 1176
-    },
-    "expo/exact": {
-      "lastSentTimestamp": 1795504213033,
-      "lastSentStars": 4998,
-      "initialRecordedStars": 4655,
-      "totalGainSinceTracked": 343
-    },
-    "modelflare-ai/AnyModelBot": {
-      "lastSentTimestamp": 1795504213033,
-      "lastSentStars": 4996,
-      "initialRecordedStars": 4586,
-      "totalGainSinceTracked": 410
-    },
-    "NiazMorshed2007/reanimate": {
-      "lastSentTimestamp": 1795504213033,
-      "lastSentStars": 2421,
-      "initialRecordedStars": 1774,
-      "totalGainSinceTracked": 647
-    },
     "waw666waw666/RegisterHub": {
       "lastSentTimestamp": 1797246411096,
       "lastSentStars": 504,
@@ -380,10 +332,10 @@
       "totalGainSinceTracked": 135
     },
     "jagdishp141/intrepid-vehicle-spy": {
-      "lastSentTimestamp": 1797416499535,
-      "lastSentStars": 124,
+      "lastSentTimestamp": 1798169401749,
+      "lastSentStars": 365,
       "initialRecordedStars": 124,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 241
     },
     "PopostAI/popost": {
       "lastSentTimestamp": 1797478539958,
@@ -392,10 +344,10 @@
       "totalGainSinceTracked": 0
     },
     "johnonline1996/flexsim": {
-      "lastSentTimestamp": 1797478539958,
-      "lastSentStars": 170,
+      "lastSentTimestamp": 1798169401749,
+      "lastSentStars": 373,
       "initialRecordedStars": 170,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 203
     },
     "doorlessai/explainer-video": {
       "lastSentTimestamp": 1797997414259,
@@ -431,6 +383,18 @@
       "lastSentTimestamp": 1797913655395,
       "lastSentStars": 2749,
       "initialRecordedStars": 2749,
+      "totalGainSinceTracked": 0
+    },
+    "future-agi/omega": {
+      "lastSentTimestamp": 1798169401749,
+      "lastSentStars": 4674,
+      "initialRecordedStars": 4674,
+      "totalGainSinceTracked": 0
+    },
+    "PycKamil/skyfall": {
+      "lastSentTimestamp": 1798169401749,
+      "lastSentStars": 2689,
+      "initialRecordedStars": 2689,
       "totalGainSinceTracked": 0
     }
   }
