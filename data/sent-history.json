@@ -7,12 +7,6 @@
       "initialRecordedStars": 299,
       "totalGainSinceTracked": 205
     },
-    "mdiri-ai/SoduWork": {
-      "lastSentTimestamp": 1795585490944,
-      "lastSentStars": 7726,
-      "initialRecordedStars": 3926,
-      "totalGainSinceTracked": 3800
-    },
     "ersinkoc/phonebox": {
       "lastSentTimestamp": 1796336589058,
       "lastSentStars": 11373,
@@ -395,6 +389,18 @@
       "lastSentTimestamp": 1798169401749,
       "lastSentStars": 2689,
       "initialRecordedStars": 2689,
+      "totalGainSinceTracked": 0
+    },
+    "yetone/alma": {
+      "lastSentTimestamp": 1798255717396,
+      "lastSentStars": 5125,
+      "initialRecordedStars": 5125,
+      "totalGainSinceTracked": 0
+    },
+    "context-dot-dev/blood-browser": {
+      "lastSentTimestamp": 1798255717396,
+      "lastSentStars": 430,
+      "initialRecordedStars": 430,
       "totalGainSinceTracked": 0
     }
   }
