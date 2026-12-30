@@ -4,6 +4,7 @@ Trang mục lục tổng hợp toàn bộ các bản tin AI & QA Automation High
 
 | Ngày (Date) | File Bản Tin | Trạng thái |
 | :--- | :--- | :--- |
+| **2026-12-30** | [Xem chi tiết](./2026-12-30.md) | 🟢 Active |
 | **2026-12-29** | [Xem chi tiết](./2026-12-29.md) | 🟢 Active |
 | **2026-12-28** | [Xem chi tiết](./2026-12-28.md) | 🟢 Active |
 | **2026-12-26** | [Xem chi tiết](./2026-12-26.md) | 🟢 Active |

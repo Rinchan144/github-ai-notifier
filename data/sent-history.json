@@ -296,10 +296,10 @@
       "totalGainSinceTracked": 0
     },
     "johnonline1996/flexsim": {
-      "lastSentTimestamp": 1798169401749,
-      "lastSentStars": 373,
+      "lastSentTimestamp": 1798602606855,
+      "lastSentStars": 701,
       "initialRecordedStars": 170,
-      "totalGainSinceTracked": 203
+      "totalGainSinceTracked": 531
     },
     "doorlessai/explainer-video": {
       "lastSentTimestamp": 1798520460431,
@@ -338,10 +338,10 @@
       "totalGainSinceTracked": 0
     },
     "future-agi/omega": {
-      "lastSentTimestamp": 1798169401749,
-      "lastSentStars": 4674,
+      "lastSentTimestamp": 1798602606855,
+      "lastSentStars": 7792,
       "initialRecordedStars": 4674,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 3118
     },
     "PycKamil/skyfall": {
       "lastSentTimestamp": 1798169401749,
@@ -365,6 +365,36 @@
       "lastSentTimestamp": 1798520460431,
       "lastSentStars": 25880,
       "initialRecordedStars": 25880,
+      "totalGainSinceTracked": 0
+    },
+    "jasersandi/AI-Girlfriend-Photo-Video-Generator": {
+      "lastSentTimestamp": 1798602606855,
+      "lastSentStars": 3966,
+      "initialRecordedStars": 3966,
+      "totalGainSinceTracked": 0
+    },
+    "nassim-arifette/mobile-runner": {
+      "lastSentTimestamp": 1798602606855,
+      "lastSentStars": 862,
+      "initialRecordedStars": 862,
+      "totalGainSinceTracked": 0
+    },
+    "cache-ide-quiet/steel-dev": {
+      "lastSentTimestamp": 1798602606855,
+      "lastSentStars": 517,
+      "initialRecordedStars": 517,
+      "totalGainSinceTracked": 0
+    },
+    "Coretree25/stagehand": {
+      "lastSentTimestamp": 1798602606855,
+      "lastSentStars": 516,
+      "initialRecordedStars": 516,
+      "totalGainSinceTracked": 0
+    },
+    "hnikolaev1990/block-goose": {
+      "lastSentTimestamp": 1798602606855,
+      "lastSentStars": 508,
+      "initialRecordedStars": 508,
       "totalGainSinceTracked": 0
     }
   }
