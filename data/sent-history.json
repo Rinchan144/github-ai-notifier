@@ -25,12 +25,6 @@
       "initialRecordedStars": 4248,
       "totalGainSinceTracked": 1869
     },
-    "R0Y00/Xbox2Windows": {
-      "lastSentTimestamp": 1796013366100,
-      "lastSentStars": 2076,
-      "initialRecordedStars": 1675,
-      "totalGainSinceTracked": 401
-    },
     "XinaTian/MROffice": {
       "lastSentTimestamp": 1796127927743,
       "lastSentStars": 5457,
@@ -66,12 +60,6 @@
       "lastSentStars": 7336,
       "initialRecordedStars": 3033,
       "totalGainSinceTracked": 4303
-    },
-    "setyamickala/airdrop-agent": {
-      "lastSentTimestamp": 1796013366100,
-      "lastSentStars": 109,
-      "initialRecordedStars": 109,
-      "totalGainSinceTracked": 0
     },
     "opensetlabs/openset-llm": {
       "lastSentTimestamp": 1796618694809,
@@ -350,16 +338,16 @@
       "totalGainSinceTracked": 0
     },
     "yetone/alma": {
-      "lastSentTimestamp": 1798255717396,
-      "lastSentStars": 5125,
+      "lastSentTimestamp": 1798689433527,
+      "lastSentStars": 8314,
       "initialRecordedStars": 5125,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 3189
     },
     "context-dot-dev/blood-browser": {
-      "lastSentTimestamp": 1798255717396,
-      "lastSentStars": 430,
+      "lastSentTimestamp": 1798689433527,
+      "lastSentStars": 5579,
       "initialRecordedStars": 430,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 5149
     },
     "the-shop/mitnc": {
       "lastSentTimestamp": 1798520460431,
@@ -395,6 +383,18 @@
       "lastSentTimestamp": 1798602606855,
       "lastSentStars": 508,
       "initialRecordedStars": 508,
+      "totalGainSinceTracked": 0
+    },
+    "DavidWalker940/skyvern": {
+      "lastSentTimestamp": 1798689433527,
+      "lastSentStars": 581,
+      "initialRecordedStars": 581,
+      "totalGainSinceTracked": 0
+    },
+    "HamiltonBongani35/qodo-gen": {
+      "lastSentTimestamp": 1798689433527,
+      "lastSentStars": 577,
+      "initialRecordedStars": 577,
       "totalGainSinceTracked": 0
     }
   }
