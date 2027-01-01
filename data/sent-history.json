@@ -25,12 +25,6 @@
       "initialRecordedStars": 4248,
       "totalGainSinceTracked": 1869
     },
-    "XinaTian/MROffice": {
-      "lastSentTimestamp": 1796127927743,
-      "lastSentStars": 5457,
-      "initialRecordedStars": 4113,
-      "totalGainSinceTracked": 1344
-    },
     "FrigadeHQ/yogurt": {
       "lastSentTimestamp": 1796618694809,
       "lastSentStars": 4290,
@@ -332,10 +326,10 @@
       "totalGainSinceTracked": 3118
     },
     "PycKamil/skyfall": {
-      "lastSentTimestamp": 1798169401749,
-      "lastSentStars": 2689,
+      "lastSentTimestamp": 1798776608402,
+      "lastSentStars": 3445,
       "initialRecordedStars": 2689,
-      "totalGainSinceTracked": 0
+      "totalGainSinceTracked": 756
     },
     "yetone/alma": {
       "lastSentTimestamp": 1798689433527,
@@ -395,6 +389,12 @@
       "lastSentTimestamp": 1798689433527,
       "lastSentStars": 577,
       "initialRecordedStars": 577,
+      "totalGainSinceTracked": 0
+    },
+    "DeadInternetStudios/wet-pixels": {
+      "lastSentTimestamp": 1798776608402,
+      "lastSentStars": 4082,
+      "initialRecordedStars": 4082,
       "totalGainSinceTracked": 0
     }
   }
